@@ -1,0 +1,27 @@
+{
+  "name": "Discord Clone Dev",
+  "image": "mcr.microsoft.com/devcontainers/universal:2",
+  "features": {
+    "ghcr.io/devcontainers/features/java:1": {
+      "version": "17",
+      "installGradle": true
+    },
+    "ghcr.io/devcontainers/features/node:1": {
+      "version": "20"
+    },
+    "ghcr.io/devcontainers/features/android-sdk:1": {
+      "version": "latest"
+    }
+  },
+  "postCreateCommand": "npm install && npm install -g @capacitor/cli && npx cap init 'Discord Clone' com.example.discordclone --web-dir=out",
+  "customizations": {
+    "vscode": {
+      "extensions": ["dbaeumer.vscode-eslint", "prisma.prisma"]
+    }
+  },
+  "forwardPorts": [3000, 3001],
+  "remoteEnv": {
+    "ANDROID_HOME": "/usr/local/lib/android/sdk",
+    "JAVA_HOME": "/usr/local/sdkman/candidates/java/current"
+  }
+}
