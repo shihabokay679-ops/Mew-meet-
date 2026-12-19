@@ -1,0 +1,8 @@
+# Termux-এ
+pkg install git -y
+git clone https://github.com/YOUR_USERNAME/discord-clone.git
+cd discord-clone
+# আগের ধাপের সব ফাইল এখানে বসাও (package.json, prisma/, src/, next.config.js)
+git add .
+git commit -m "initial discord clone"
+git push
